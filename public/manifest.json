@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Korean Job Analyzer",
+  "version": "1.0.0",
+  "description": "Analyze Korean job postings (Saramin, Wanted, JobKorea), extract tech stacks, requirements, and salary comparisons locally.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.saramin.co.kr/*",
+    "https://*.wanted.co.kr/*",
+    "https://*.jobkorea.co.kr/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.saramin.co.kr/*",
+        "https://*.wanted.co.kr/*",
+        "https://*.jobkorea.co.kr/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Korean Job Analyzer</title>
+  <style>
+    body { width: 320px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 12px; margin: 0; background: #f9fafb; color: #111827; }
+    h2 { font-size: 16px; margin-top: 0; color: #2563eb; }
+    button { width: 100%; background: #2563eb; color: white; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-top: 8px; }
+    button:hover { background: #1d4ed8; }
+    .result { margin-top: 12px; font-size: 13px; background: white; padding: 8px; border-radius: 6px; border: 1px solid #e5e7eb; }
+    .badge { display: inline-block; background: #e0e7ff; color: #3730a3; padding: 2px 6px; border-radius: 4px; font-size: 11px; margin-right: 4px; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <h2>🇰🇷 Korean Job Analyzer</h2>
+  <p style="font-size: 12px; color: #4b5563;">Saramin, Wanted, JobKorea 포스팅 분석기</p>
+  <button id="analyzeBtn">현재 페이지 분석하기</button>
+  <div id="output" class="result" style="display: none;"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
